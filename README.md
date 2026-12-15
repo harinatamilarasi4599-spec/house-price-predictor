@@ -27,7 +27,7 @@ Observations
  5. The top 5 correlated features are identified using correlation analysis.
 
 Tools Used
- Python
- Pandas
- Matplotlib
- Google Colab
+ 1. Python
+ 2. Pandas
+ 3. Matplotlib
+ 4. Google Colab

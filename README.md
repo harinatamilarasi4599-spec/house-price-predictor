@@ -6,11 +6,11 @@ Project Overview
 This project aims to predict house prices using Machine Learning.
 
 Dataset
- Dataset: House Prices – Advanced Regression Techniques
- Source: Kaggle
- Total rows: 1460
- Total columns: 81
- Target column: SalePrice
+ 1. Dataset: House Prices – Advanced Regression Techniques
+ 2. Source: Kaggle
+ 3. Total rows: 1460
+ 4. Total columns: 81
+ 5. Target column: SalePrice
 
 Week 1 Activities
  1. Loaded the dataset using Pandas.

@@ -69,4 +69,4 @@ What I Learned
  5. How to train and evaluate a Linear Regression model using RMSE.
 
 Conclusion
-   Successfully built a baseline Linear Regression model for house price prediction and evaluated its performance using RMSE.
+     Successfully built a baseline Linear Regression model for house price prediction and evaluated its performance using RMSE.

@@ -2,7 +2,7 @@
 
 House Price Predictor – Week 1
 
-Project Overview
+Project Overview -
 This project aims to predict house prices using Machine Learning.
 
 Dataset
@@ -36,7 +36,7 @@ Week 2 – Baseline Model
 
 Project: House Price Predictor
 
-Objective
+Objective -
 To build a basic Machine Learning model that predicts house prices using different house features.
 
 Tasks Completed
@@ -68,5 +68,5 @@ What I Learned
  4. How to build a Machine Learning pipeline.
  5. How to train and evaluate a Linear Regression model using RMSE.
 
-Conclusion
+Conclusion -
  Successfully built a baseline Linear Regression model for house price prediction and evaluated its performance using RMSE.

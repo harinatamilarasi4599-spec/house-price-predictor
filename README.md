@@ -48,25 +48,25 @@ Tasks Completed
  6. Model Evaluation: Evaluated the model using Root Mean Squared Error (RMSE).
 
 Tools and Technologies
- 1.Python
- 2.Google Colab
- 3.Pandas
- 4.NumPy
- 5.Matplotlib
- 6.Scikit-learn
- 7.GitHub
+ 1. Python
+ 2. Google Colab
+ 3. Pandas
+ 4. NumPy
+ 5. Matplotlib
+ 6. Scikit-learn
+ 7. GitHub
 
 Model Evaluation
- 1.Model: Linear Regression
- 2.Evaluation Metric: RMSE
- 3.Baseline RMSE: [Enter your actual RMSE value]
+ 1. Model: Linear Regression
+ 2. Evaluation Metric: RMSE
+ 3. Baseline RMSE: [31294.99097443936]
 
 What I Learned
- 1.How to split a dataset into training and validation sets.
- 2.How to handle missing values.
- 3.How to convert categorical data into numerical data.
- 4.How to build a Machine Learning pipeline.
- 5.How to train and evaluate a Linear Regression model using RMSE.
+ 1. How to split a dataset into training and validation sets.
+ 2. How to handle missing values.
+ 3. How to convert categorical data into numerical data.
+ 4. How to build a Machine Learning pipeline.
+ 5. How to train and evaluate a Linear Regression model using RMSE.
 
 Conclusion
   Successfully built a baseline Linear Regression model for house price prediction and evaluated its performance using RMSE.

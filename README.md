@@ -37,7 +37,7 @@ Week 2 – Baseline Model
 Project: House Price Predictor
 
 Objective
- To build a basic Machine Learning model that predicts house prices using different house features.
+To build a basic Machine Learning model that predicts house prices using different house features.
 
 Tasks Completed
  1. Train and Validation Split: Divided the dataset into 80% training data and 20% validation data.
@@ -69,4 +69,4 @@ What I Learned
  5. How to train and evaluate a Linear Regression model using RMSE.
 
 Conclusion
-     Successfully built a baseline Linear Regression model for house price prediction and evaluated its performance using RMSE.
+ Successfully built a baseline Linear Regression model for house price prediction and evaluated its performance using RMSE.
